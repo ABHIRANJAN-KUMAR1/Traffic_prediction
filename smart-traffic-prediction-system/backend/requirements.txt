@@ -1,0 +1,15 @@
+django>=5.1,<5.2
+djangorestframework>=3.15,<3.16
+djangorestframework-simplejwt>=5.3,<5.4
+drf-spectacular>=0.27,<0.28
+django-cors-headers>=4.6,<4.7
+psycopg2-binary>=2.9,<3.0
+celery>=5.4,<5.5
+redis>=5.2,<5.3
+shap>=0.46; python_version < "3.15"
+pandas>=2.2; python_version < "3.15"
+numpy>=2.0; python_version < "3.15"
+scikit-learn>=1.5; python_version < "3.15"
+joblib>=1.4; python_version < "3.15"
+gunicorn>=23.0,<24.0
+whitenoise>=6.8,<6.9

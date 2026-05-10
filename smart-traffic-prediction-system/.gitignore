@@ -1,0 +1,27 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+backend/db.sqlite3
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/venv/
+backend/staticfiles/*
+!backend/staticfiles/.gitkeep
+backend/media/*
+!backend/media/.gitkeep
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Env
+backend/.env
+frontend/.env
